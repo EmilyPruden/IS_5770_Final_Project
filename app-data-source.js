@@ -8,7 +8,7 @@ const postgreSQL = new DataSource({
     password:process.env.DB_PASSWORD,
     database:process.env.DB_DATABASE,
     ssl:{rejectUnauthorized:false},
-    synchronize:true,
+    synchronize:process.env.NODE_ENV==="dev",
     entities: [__dirname + "/entities/**/*{.js,.ts}"]
 })
 

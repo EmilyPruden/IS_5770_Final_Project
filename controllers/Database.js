@@ -4,9 +4,6 @@ const DyeTable = require("../entities/Dyes.entities");
 const dyeRepo = postgres.manager.getRepository(DyeTable);
 
 const index = async (req, res) => {
-    const selectedCategory = req.query.category;
-
-    // the filtered, name-sorted list for the table
     const dyeList = await dyeRepo.find({
         order: { name: "ASC" }
     });
@@ -15,7 +12,8 @@ const index = async (req, res) => {
 };
 
 const show = async (req, res) => {
-    const id = req.params.id;
+    const dye = await dyeRepo.findOneBy({ id: req.params.id });
+    res.render(`Database/${dye.url}`, { title: dye.name })
 };
 
 module.exports = { index, show };

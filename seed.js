@@ -5,10 +5,10 @@ const DyeTable = require("./entities/Dyes.entities");
 const ProductTable = require("./entities/Products.entities");
 
 const dyes = [
-    {name: "Dyer's Woad", scientificName: "Isatis tinctoria", color: "Blue", nativeTo: "Southeastern Russia", usedIn: "Europe, North Africa, Central Asia"},
-    {name: "Weld", scientificName:"Reseda luteola", color:"Yellow", nativeTo:"Europe, Western Asia", usedIn:"Europe, Western Asia, Mediterranean"},
-    {name:"Madder", scientificName:"Rubia tinctorum", color:"Red", nativeTo:"Mediterranean, Central Asia", usedIn:"Mediterranean, Central Asia, Europe"},
-    {name:"Eastern Black Walnut", scientificName:"Juglans nigra", color:"Brown", nativeTo:"North America", usedIn:"North America, Europe"}
+    {name: "Dyer's Woad", scientificName: "Isatis tinctoria", color: "Blue", nativeTo: "Southeastern Russia", usedIn: "Europe, North Africa, Central Asia", url:"dyers-woad"},
+    {name: "Weld", scientificName:"Reseda luteola", color:"Yellow", nativeTo:"Europe, Western Asia", usedIn:"Europe, Western Asia, Mediterranean", url:"weld"},
+    {name:"Madder", scientificName:"Rubia tinctorum", color:"Red", nativeTo:"Mediterranean, Central Asia", usedIn:"Mediterranean, Central Asia, Europe", url:"madder"},
+    {name:"Eastern Black Walnut", scientificName:"Juglans nigra", color:"Brown", nativeTo:"North America", usedIn:"North America, Europe", url:"eastern-black-walnut"}
 ];
 
 const products = [

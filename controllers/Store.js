@@ -9,7 +9,7 @@ const index = async (req, res) => {
   const products = await productRepo.find({
     order: { id: "ASC" },
   });
-  res.render("Product/index", {
+  res.render("Store/index", {
     title: "All Products",
     products
   });
@@ -25,7 +25,7 @@ const show = async (req, res) => {
     where: { category: { id: product.category.id }, id: Not(product.id) },
     take: 4,
   });
-  res.render("Product/show", { title: product.name, product, related, notice: req.query.notice });
+  res.render("Store/show", { title: product.name, product, related, notice: req.query.notice });
 };
 
 module.exports = { index, show };

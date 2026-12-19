@@ -10,26 +10,6 @@ body {
     background-color:#ffffff; 
     margin: 0;
 }
-#homehero {
-    height: 300px;
-    background-image: url("./images/hero.jpg");
-    background-position:right bottom;
-    background-repeat: no-repeat;
-    position:relative;
-    background-size: cover;
-    padding-top: 3%;
-    font-family: "Almendra SC";
-    letter-spacing: 0.2em;
-    font-size: 1.2em;
-}
-#homehero a {
-    color: #ffffff;
-    text-decoration: none;
-    padding-left: 10%;
-}
-#homehero a:hover {
-    color: #ACBFA4;
-}
 header {
     background-color: #073B11;
     background-image: url("images/gslogo.png");
@@ -193,6 +173,20 @@ footer {
 footer a {
     color: #ffffff;
     text-decoration: underline;
+}
+table {
+    border-collapse: collapse;
+}
+table, th, td {
+    border: 2px solid #073B11;
+}
+thead {
+    background-color: #ACBFA4;
+    color:#073B11;
+}
+th, td {
+    padding: 8px;
+    text-align: left;
 }
 
 @media (min-width: 600px) {

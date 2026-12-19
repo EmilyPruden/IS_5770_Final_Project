@@ -1,7 +1,7 @@
 {
-  "name": "shopping-app",
+  "name": "green-stag",
   "version": "1.0.0",
-  "description": "Express MVC shop built on the Start Bootstrap shop themes",
+  "description": "IS 5770 final project",
   "main": "app.js",
   "scripts": {
     "start": "node app.js",

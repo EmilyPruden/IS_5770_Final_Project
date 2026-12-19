@@ -6,7 +6,7 @@
         <tbody>
             <% dyeList.forEach(function (dye) { %>
             <tr>
-            <td><a href="/dye/<%= dye.id %>"><%= dye.name %></a><br><%= dye.scientificName %></td>
+            <td><a href="/database/<%= dye.id %>"><%= dye.name %></a><br><em><%= dye.scientificName %></em></td>
             <td><%= dye.color %></td>
             <td><%= dye.nativeTo %></td>
             <td><%= dye.usedIn %></td>
