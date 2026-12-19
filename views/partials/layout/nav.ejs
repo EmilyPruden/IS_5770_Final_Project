@@ -1,0 +1,17 @@
+    <nav>
+        <ul>
+            <li><a href="/index">Home</a></li>
+            <li><a href="/database">Database</a></li>
+            <li><a href="/store">Store</a></li>
+            <% if (user) { %>
+                <li><a href="/bookmarks">Bookmarks</a></li>
+                <li class="dropdown"><%= user.username %>
+                    <ul class="dropdown-menu">
+                        <li><a href="/logout">Sign Out</a></li>
+                    </ul>
+                </li>
+            <% }else{ %>
+                <li><a href="/signin">Sign In</a></li>
+            <% } %>
+        </ul>
+    </nav>

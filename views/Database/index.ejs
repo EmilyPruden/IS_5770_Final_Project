@@ -1,0 +1,18 @@
+<%- include("../partials/layout/top") %>
+<main>
+    <h2>Natural Dye Database</h2>
+    <table>
+        <thead><tr><th>Name</th><th>Color</th><th>Native To</th><th>Cultivated In</th></tr></thead>
+        <tbody>
+            <% dyeList.forEach(function (dye) { %>
+            <tr>
+            <td><a href="/dye/<%= dye.id %>"><%= dye.name %></a><br><%= dye.scientificName %></td>
+            <td><%= dye.color %></td>
+            <td><%= dye.nativeTo %></td>
+            <td><%= dye.usedIn %></td>
+            </tr>
+            <% }) %>
+        </tbody>
+    </table>
+</main>
+<%- include("../partials/layout/footer") %>

@@ -1,0 +1,15 @@
+<div class="card-grid">
+<% if (items && items.length > 0) { %>
+    <% items.forEach(item => { %>
+    <a href="/items/<%= item.id %>" class="card">
+        <img src="<%= item.image %>" alt="<%= item.title %>">
+        <div class="card-content">
+        <h2><%= item.title %></h2>
+        <p><%= item.description %></p>
+        </div>
+    </a>
+    <% }) %>
+<% } else { %>
+    <p>No items available.</p>
+<% } %>
+</div>

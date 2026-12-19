@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Almendra+SC&family=Aref+Ruqaa:wght@400;700&family=Yrsa:ital,wght@0,300..700;1,300..700&display=swap');
+* {
+    box-sizing: border-box;
+}
+#wrapper { 
+    background-color:#ffffff;
+    padding: 0; 
+}
+body {
+    background-color:#ffffff; 
+    margin: 0;
+}
+#homehero {
+    height: 300px;
+    background-image: url("./images/hero.jpg");
+    background-position:right bottom;
+    background-repeat: no-repeat;
+    position:relative;
+    background-size: cover;
+    padding-top: 3%;
+    font-family: "Almendra SC";
+    letter-spacing: 0.2em;
+    font-size: 1.2em;
+}
+#homehero a {
+    color: #ffffff;
+    text-decoration: none;
+    padding-left: 10%;
+}
+#homehero a:hover {
+    color: #ACBFA4;
+}
+header {
+    background-color: #073B11;
+    background-image: url("images/gslogo.png");
+    background-repeat: no-repeat;
+    background-size: 55px;
+    background-position: left;
+    padding: 1px 0 10px 0;
+    font-family: "Almendra SC";
+    letter-spacing: 0.2em;
+    border-bottom: 2px solid #ffffff;
+    border-left: 4px solid #073B11;
+}
+header a {
+    text-decoration: none;
+    padding-left: 90px;
+    color: #ffffff;
+}
+header a:visited {
+    color: #E2E8CE;
+}
+header a:hover {
+    color: #ACBFA4;
+}
+nav {
+    text-align: center; 
+    font-family: "Aref Ruqaa";
+    font-size: 1.2em;
+    background-color: #073B11;
+}
+nav a { 
+    text-decoration: none; 
+}
+nav a:link {
+    color: #ffffff
+}
+nav a:visited {
+    color: #E2E8CE;
+}
+nav a:hover {
+    color: #ACBFA4;
+}
+nav ul {
+    display: flex;
+    flex-direction: row;
+    font-size: 1.25em;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav li {
+    border-right: 1px solid #ffffff;
+    border-left: 1px solid #ffffff;
+    padding: .3em 1em;
+    width:100%
+}
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+  display: block;
+}
+
+main {
+    background-color: #ffffff;
+    display: block;
+    padding: 0 1.2em 2em 1.2em;
+    font-family: "Yrsa";
+    font-size: 1.3em
+}
+h2 {
+    font-size: 2em;
+}
+h2, h3 {
+    color: #687792;
+    font-family: "Aref Ruqaa";
+}
+main ul {
+    padding-left: 2em;
+}
+main a {
+    color: #073B11;
+}
+main a:visited {
+    color: #5C804D;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+.card-content {
+  padding: 1rem;
+}
+.button {
+    text-align: center;
+}
+.button a {
+    text-decoration: none;
+    background-color: #073B11;
+    padding: 2%;
+    color: #ffffff;
+}
+.button a:hover {
+    background-color: #ACBFA4;
+    color:#073B11
+}
+img {
+ border-style: none;
+ max-width: 100%;
+ height: auto;
+}
+.floatright {
+    float:right;
+    border-radius:5px;
+    margin-top: -8%;
+    margin-left: 2%;
+}
+.scientific {
+    margin-top: -2%;
+    margin-left: 2%;
+    
+}
+.articles {
+    padding-left: 5%;
+}
+#mobile {
+    display: inline;
+}
+#desktop {
+    display: none;
+}
+footer {
+    padding: .5em 1em 4em 1em;
+    background-color: #073B11;
+    background-image: url("images/gslogo.png");
+    background-repeat: no-repeat;
+    background-size: 20px;
+    background-position: center bottom;
+    color: #ffffff; 
+    font-size: .60em; 
+    font-style: italic; 
+    border-bottom: 10px solid #073B11;
+}
+footer a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+@media (min-width: 600px) {
+    header {
+		padding-left: 0;
+		text-align: center;
+	}
+	h1 {
+		font-size: 3em;
+	}
+	nav ul {
+		flex-flow: row nowrap;
+		justify-content: space-around;
+	}
+    #homehero {
+		background-image: url("images/hero.jpg");
+		height: 50vh;
+	}
+    #mobile {
+		display: none;
+	}
+	#desktop {
+		display: inline;
+	}
+}
+
+@media (min-width: 1024px) {
+    
+}
